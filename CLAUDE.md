@@ -16,6 +16,8 @@ Run `task --list` for the current set.
 
 ## Architecture
 
+Read `docs/adr/` before proposing architectural changes. For a new decision, use the next four-digit number and follow the existing filename and prose conventions, including links both ways when one replaces another.
+
 One file, `main.go`, in `package main`:
 
 - `striker` decides what each second strikes. The first reading only takes its bearings, and a boundary is struck once.
