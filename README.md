@@ -27,3 +27,5 @@ cuckoo is inspired by Robert C. Martin's [cuckoo-clock](https://github.com/uncle
 ## Development
 
 `task setup` installs the toolchain, and bare `task` runs the gate.
+
+Read the [architectural decisions](docs/adr/) for the choices behind the clock.
